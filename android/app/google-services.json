@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "426029242982",
+    "project_id": "shahzalal-app",
+    "storage_bucket": "shahzalal-app.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:426029242982:android:0db0516b1d6b92caf36ba7",
+        "android_client_info": {
+          "package_name": "com.example.live_circket_scrore"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBJtSAVcL0qi4gH_2dAwZRgK16pjfDuTpU"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
